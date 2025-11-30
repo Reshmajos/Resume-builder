@@ -8,7 +8,7 @@ import History from './pages/History'
 import Pnf from './pages/Pnf'
 import Header from './components/Header'
 import Footer from './components/Footer'
-import ViewResume from './pages/Viewresume'
+import ViewResume from './pages/ViewResume'
 
 
 
